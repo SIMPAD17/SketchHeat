@@ -33,7 +33,7 @@
   <div class="wrap">
     <article class="prose">
       <h1 class="page-title">Sketch Heat Terms of Use</h1>
-      <p class="updated">Last updated: November 6, 2026</p>
+      <p class="updated">Last updated: November 10, 2026</p>
 
       <p>These Terms of Use (“Terms”) are an agreement between you and Omnis Dragon LLC, doing business as Journey On (“Journey On”, “we”, “us”). They cover the Sketch Heat app for iPhone and iPad (“Sketch Heat” or “the app”), the Sketch Heat web app once it is available, and the Sketch Heat Pro subscription. Please read them in full, and especially section 4 (Educational use only), section 11 (No warranty) and section 12 (Limitation of liability). By downloading or using the app, you agree to these Terms. If you do not agree, do not use the app.</p>
 
@@ -78,7 +78,7 @@
       </ul>
 
       <h2 id="educational-use">4. Educational use only</h2>
-      <p><strong>4.1 What Sketch Heat is for.</strong> Sketch Heat is an educational tool. Use it to learn how heat moves through parts, how they warm up, cool down, melt and freeze, how moisture, salt or a gas spreads through a solid, and how the finite element method works: draw a part, then see its temperature and where the heat flows. Use it for education, learning, teaching and exploring ideas only.</p>
+      <p><strong>4.1 What Sketch Heat is for.</strong> Sketch Heat is an educational tool. Use it to learn how heat moves through parts, how they warm up and cool down, and how the finite element method works: draw a part, then see its temperature and where the heat flows. Use it for education, learning, teaching and exploring ideas only.</p>
       <p><strong>4.2 Not a substitute for professional work.</strong> Sketch Heat does not replace any of the following:</p>
       <ul>
         <li>a qualified engineer or other professional;</li>
@@ -96,8 +96,8 @@
         <li>the corrosion of steel in concrete, and hydrogen taken up by steel;</li>
         <li>any medical or health matter.</li>
       </ul>
-      <p>The temperatures, heat flows, U-values, times to reach a temperature and the other results that Sketch Heat shows come from typical material, fluid and surface values, published correlations and a simplified model. They are not the ratings, declared values or limits of any code, standard or product.</p>
-      <p>Some built-in examples show situations that involve safety: Cooking a steak, Soldering iron tip, CPU cold plate, Window frame thermal bridge, Salt into a concrete wall and Hydrogen through a steel plate. They are teaching examples. They do not show that any real part, building, product or food is safe.</p>
+      <p>The temperatures, heat flows, U-values, times to reach a temperature and the other results that Sketch Heat shows come from typical material and surface values, the heat transfer coefficients you type and a simplified model. They are not the ratings, declared values or limits of any code, standard or product.</p>
+      <p>Some built-in examples show situations that involve safety: Heat sink, LED on a board, Window frame thermal bridge, Insulated tank, Soldering iron tip and Frying pan handle. They are teaching examples. They do not show that any real part, building, product or food is safe.</p>
       <p><strong>4.4 You are responsible for how you use the results.</strong> You decide whether and how to use anything Sketch Heat shows, and you bear the risk of that decision. If you share results, reports or sketches with others, do not present them as validated, certified or professional engineering results.</p>
       <p><strong>4.5 No warranty, limited liability.</strong> Sketch Heat and its results are provided “as is”, without warranty of any kind, including any warranty of accuracy (<a href="#no-warranty">section 11</a>). To the maximum extent permitted by law, Journey On is not liable for any loss, damage, injury or claim that results from using or relying on Sketch Heat or its results (<a href="#liability">section 12</a>). These sections add to the “No Warranty” and “Limitation of Liability” sections of Apple’s Standard EULA and are consistent with them.</p>
 
@@ -106,27 +106,20 @@
       <p><strong>5.2 What the model leaves out or simplifies.</strong></p>
       <ul>
         <li>Three-dimensional heat flow, and any physics other than heat.</li>
-        <li>Fluids. A convection edge uses a heat transfer coefficient (h), typed or worked out from a published correlation; the flow of the fluid is not calculated. Correlations match experiments only within their own scatter, which can reach 20% or more, and that scatter is part of every h they give. A fluid stream carries heat along its channel in one dimension: it stores no heat of its own over time, and it leaves out recirculation, mixing and the flow pattern. Its pressure drop is an estimate for smooth walls.</li>
+        <li>Fluids. A convection edge uses a heat transfer coefficient (h) that you type, with the temperature of the fluid; the flow of the fluid is not calculated, and h is not worked out from it.</li>
         <li>Radiation. Surfaces are gray and diffuse, each with one emissivity that does not depend on wavelength. Gases that absorb radiation, such as flames and furnace gases, are not modeled, and neither is sunlight passing through glass. Radiation to the surroundings assumes that an edge sees nothing but its surroundings, and that they are large compared with the part. Radiation between surfaces is worked out only in per-unit-depth models, mirrored across one symmetry line at most.</li>
-        <li>Contact. A joint between two solids is a resistance that stores no heat. Solids that touch are joined unless a contact line runs along the joint.</li>
-        <li>Materials. Each material has one thermal conductivity, a table of conductivity against temperature, or a conductivity along and across one direction. Density and specific heat do not change with temperature, except over a melting range. A conductivity table that changes steeply can make results depend on the number of steps and on where the calculation starts.</li>
-        <li>Material, fluid and surface values. The library holds typical values from published sources and makers’ data sheets, each with the temperature and condition its source gives. Real parts, fluids and surfaces vary with the grade, the supplier, the finish and the manufacturing process, 3D-printed parts especially. Some values have no checked source and are shown as “not set”, and a material without them cannot be used for the analyses that need them.</li>
-        <li>Melting and freezing. One density serves both phases, so the change of volume on melting is left out. Melting takes place over a narrow range of temperature, 0.1 K unless the material sets another, which adds a small error to the front and to the melted amount. Heat crosses the melted liquid by conduction only; flow in the liquid is not modeled.</li>
-        <li>Diffusion. Each material has one diffusivity, and the concentration does not jump between two materials, or between a solid and the air or water around it.</li>
+        <li>Joints. Solids that touch are joined as one; a resistance at the joint between them is not modeled.</li>
+        <li>Materials. Each material has one thermal conductivity, the same in every direction. Density, specific heat and conductivity do not change with temperature.</li>
+        <li>Material and surface values. The library holds typical values from published sources and makers’ data sheets, each with the temperature and condition its source gives. Real parts and surfaces vary with the grade, the supplier, the finish and the manufacturing process, 3D-printed parts especially. Some values have no checked source and are shown as “not set”, and a material without them cannot be used for the analyses that need them.</li>
         <li>Singular points. At a point heat source the temperature, and at a sharp inside corner the heat flux, are not finite in theory. The values shown there depend on the mesh and keep rising as the mesh gets finer; the heat totals do not.</li>
         <li>The mesh. Every result is an approximation on a mesh of a set fineness. The app shows an estimate of the error, which is itself an estimate.</li>
         <li>Time steps. Results within the first few steps after a sudden change are less accurate, and a long run needs more steps.</li>
       </ul>
       <p>Help and shortcuts &gt; Model in the app describes the model in more detail.</p>
-      <p><strong>5.3 Verified against exact solutions and benchmark cases, not validated against the real world.</strong> The calculation has been verified against published exact solutions and benchmark cases. Its results were compared with published values, and each comparison had to fall within a set tolerance: 0.5% for exact temperatures and heat flows, and for radiation; 1% for peak heat fluxes on curved edges, for temperatures over time (as a share of the temperature change), and for times to reach a temperature; 2% for published formulas that are themselves approximations, and for the position of a melt front. The published correlations were checked against their printed forms and ranges, not against experiments. The cases are:</p>
+      <p><strong>5.3 Verified against exact solutions and benchmark cases, not validated against the real world.</strong> The calculation has been verified against published exact solutions and benchmark cases. Its results were compared with published values, and each comparison had to fall within a set tolerance: 0.5% for exact temperatures and heat flows, and for radiation; 1% for peak heat fluxes on curved edges, for temperatures over time (as a share of the temperature change), and for times to reach a temperature; 2% for published formulas that are themselves approximations. The cases are:</p>
       <ul>
         <li>heat conduction through plane walls, with convection and with a heat source, a hollow cylinder, a cooling fin, a suddenly heated block, a slab cooled by convection, a point heat source, and the time to reach a temperature: Lienhard, J. H. V and Lienhard, J. H. IV (2024), <cite>A Heat Transfer Textbook</cite>, 6th ed.;</li>
         <li>radiation: a body cooling or heating by radiation alone, two parallel plates, a radiation shield, and the view factors between surfaces, with and without blocking: Howell, J. R. and Siegel, R. (1969), <cite>Thermal Radiation Heat Transfer</cite>, vol. II, NASA SP-164; Howell, J. R., <cite>A Catalog of Radiation Heat Transfer Configuration Factors</cite>; and Lienhard and Lienhard (2024);</li>
-        <li>convection correlations for still and moving fluids, banks of tubes, and flow inside tubes, channels and annuli: Lienhard and Lienhard (2024), and Lundberg, R. E., Reynolds, W. C. and Kays, W. M. (1963), NASA TN D-1972;</li>
-        <li>a contact resistance between two solids, and a conductivity that changes with temperature or direction: Lienhard and Lienhard (2024), and Toptan, A. et al. (2020), <cite>Journal of Verification, Validation and Uncertainty Quantification</cite> 5, 041002;</li>
-        <li>fluid streams along a heated wall, counterflow and parallel-flow heat exchangers, and the pressure drop in tubes and channels: Lienhard and Lienhard (2024), and Colebrook, C. F. (1939), <cite>Journal of the Institution of Civil Engineers</cite> 11, 133–156;</li>
-        <li>melting and freezing: Neumann’s solution, as Tarzia, D. A. (2011) states it, in <cite>Advanced Topics in Mass Transfer</cite>, InTech, 439–484;</li>
-        <li>diffusion into a solid from a surface held at a set concentration: Lienhard and Lienhard (2024);</li>
         <li>patch tests that each element must pass exactly, a hollow cylinder on finer and finer meshes, and the balance of heat in every case.</li>
       </ul>
       <p>These checks show that the model’s equations are solved as intended for those cases. They do not show that the model represents any real part, building or product. Sketch Heat has not been validated against measurements, physical tests or certified engineering software, and it has not been tested in real-world scenarios. The checks were run on a computer with the same calculation code, which gives identical results in the JavaScript engine of iPhone and iPad.</p>
@@ -157,19 +150,17 @@
       <ul>
         <li>open and run every built-in example, in every analysis, change what it shows, and read its results;</li>
         <li>draw your own outline and holes in a plate of aluminum 6061-T6 or copper, with a hot edge and a cooled edge, change the hot edge’s temperature, the cooled edge’s h and fluid temperature, and the plate’s thickness, and see its steady temperatures at the Coarse or Medium mesh;</li>
-        <li>use projects, save and open files, switch between SI and US customary units, and read the help;</li>
-        <li>view the sample paper drawing.</li>
+        <li>use projects, save and open files, switch between SI and US customary units, and read the help.</li>
       </ul>
       <p><strong>8.2 What Sketch Heat Pro adds.</strong></p>
       <ul>
-        <li>Every condition: heat flux, heat sources, radiation, fluid streams, contact and symmetry, and probes.</li>
+        <li>Every condition: more temperatures and convection, heat flux, heat sources, radiation and symmetry, and probes.</li>
+        <li>Radiation between surfaces that see each other.</li>
         <li>Every material, and your own materials.</li>
-        <li>Heat over time, melting and freezing, and diffusion.</li>
+        <li>Heat over time, played back with a slider.</li>
         <li>Per-unit-depth and axisymmetric models.</li>
-        <li>Convection worked out from the situation: still or moving air, water or oil.</li>
         <li>Fine meshes for more detail.</li>
         <li>Edit the examples.</li>
-        <li>Import your own paper drawings from a photo.</li>
         <li>Reports with the model settings and probe readings.</li>
       </ul>
       <p>Sections 8.3 to 8.12 cover Sketch Heat Pro bought in the app through the App Store. Section 8.13 covers Sketch Heat Pro bought on our website.</p>
@@ -203,11 +194,11 @@
       </ul>
 
       <h2 id="rights">10. Our rights and third-party software</h2>
-      <p>The app, its examples, help texts, material library, fluid and surface data and design belong to Omnis Dragon LLC or its licensors. They are protected by copyright and other laws, and all rights not granted to you are reserved. The app includes open-source software and fonts under their own licenses, listed in the app under Menu &gt; Third-party notices. For those components, their licenses apply. “Sketch Heat” and “Journey On” are names of Omnis Dragon LLC. The published works named in the app and in section 5, and the sources of the material, fluid and surface values, belong to their authors and publishers; naming them does not mean they endorse Sketch Heat. Material names such as “6061-T6” and “Ti-6Al-4V” name grades, not suppliers.</p>
+      <p>The app, its examples, help texts, material library, surface data and design belong to Omnis Dragon LLC or its licensors. They are protected by copyright and other laws, and all rights not granted to you are reserved. The app includes open-source software and fonts under their own licenses, listed in the app under Menu &gt; Third-party notices. For those components, their licenses apply. “Sketch Heat” and “Journey On” are names of Omnis Dragon LLC. The published works named in the app and in section 5, and the sources of the material, fluid and surface values, belong to their authors and publishers; naming them does not mean they endorse Sketch Heat. Material names such as “6061-T6” and “Ti-6Al-4V” name grades, not suppliers.</p>
       <p>iPhone, iPad, and Apple Pencil are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
 
       <h2 id="no-warranty">11. No warranty</h2>
-      <p class="caps">You use the app and its results at your sole risk. To the maximum extent permitted by applicable law, the app, its results, its material, fluid and surface values, and any services provided through it are provided “as is” and “as available”, with all faults and without warranty of any kind. Journey On disclaims all warranties and conditions, whether express, implied, or statutory. These include any warranty or condition of merchantability, satisfactory quality, fitness for a particular purpose, accuracy, quiet enjoyment, and non-infringement. In particular, we do not warrant that results match real-world behavior, that any part, building or product reaches or stays within the temperatures shown, that material, fluid and surface values match any real material, fluid or surface, or that the app will be uninterrupted or free of errors. No advice or information from us creates a warranty. Some jurisdictions do not allow the exclusion of implied warranties or limits on statutory rights of consumers, so some of these exclusions may not apply to you.</p>
+      <p class="caps">You use the app and its results at your sole risk. To the maximum extent permitted by applicable law, the app, its results, its material and surface values, and any services provided through it are provided “as is” and “as available”, with all faults and without warranty of any kind. Journey On disclaims all warranties and conditions, whether express, implied, or statutory. These include any warranty or condition of merchantability, satisfactory quality, fitness for a particular purpose, accuracy, quiet enjoyment, and non-infringement. In particular, we do not warrant that results match real-world behavior, that any part, building or product reaches or stays within the temperatures shown, that material, fluid and surface values match any real material, fluid or surface, or that the app will be uninterrupted or free of errors. No advice or information from us creates a warranty. Some jurisdictions do not allow the exclusion of implied warranties or limits on statutory rights of consumers, so some of these exclusions may not apply to you.</p>
 
       <h2 id="liability">12. Limitation of liability</h2>
       <p class="caps">To the maximum extent permitted by applicable law, Omnis Dragon LLC, its members, managers, employees, and contractors are not liable for:</p>

@@ -7,14 +7,18 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)">
-<title>Sketch Heat: draw a part, see where the heat flows</title>
-<meta name="description" content="Sketch Heat is an educational app for iPhone and iPad for learning heat transfer from simple sketches. Draw a part, heat it and cool it, and see the temperature, where the heat flows, how fast it warms up, and where a melt front is.">
+<title>Sketch Heat: draw a part, see the heat</title>
+<meta name="description" content="Sketch Heat is an educational app for iPhone and iPad for learning heat transfer from simple sketches. Draw a part, heat it and cool it, and see the temperature, where the heat flows, and how fast it warms up or cools down.">
 <link rel="canonical" href="https://sketchheat.journeyon.co/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sketchheat.journeyon.co/">
 <meta property="og:title" content="Sketch Heat">
-<meta property="og:description" content="Draw a part, see where the heat flows. An educational app for iPhone and iPad.">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="Draw a part, see the heat. An educational app for iPhone and iPad.">
+<meta property="og:image" content="https://sketchheat.journeyon.co/media/hero-landscape.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="768">
+<meta property="og:image:alt" content="A heat sink warmed by a chip under its base, drawn in colored pencil, from the launch animation of the Sketch Heat app.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
 </head>
@@ -38,67 +42,145 @@
 <main id="main" tabindex="-1">
 
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
+    <div class="wrap hero-grid">
       <div class="hero-text">
         <p class="eyebrow">For iPhone and iPad</p>
         <h1 id="hero-title">Sketch Heat</h1>
-        <p class="hero-line">Draw a part, see where the <span class="pencil short">heat</span> flows.</p>
+        <p class="hero-line">Draw a part, see the <span class="pencil short">heat</span>.</p>
         <p class="hero-sub">An educational app for learning heat transfer. Draw a part, heat it and cool it, pick a material, and see the temperature and where the heat flows as you draw.</p>
         <div class="actions">
-          <a class="btn primary" href="https://apps.apple.com/us/developer/journey-on/id1807155063">Coming soon to the App Store</a>
+          <a class="btn primary" href="https://apps.apple.com/app/sketch-heat/id6831361610">Download on the App Store</a>
           <a class="btn" href="#draw">See the features</a>
         </div>
+        <div class="note sale">
+          <p><strong>Black Friday to Cyber Monday: Sketch Heat Pro is half price.</strong> The code <span class="mono">BLACKFRIDAY</span> takes half off your first year, and <span class="mono">BLACKFRIDAYMONTHLY</span> half off your first 3 months. Until November 30; not for current subscribers.</p>
+          <p class="sale-links"><a href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6831361610&amp;code=BLACKFRIDAY">Half off your first year</a> <a href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6831361610&amp;code=BLACKFRIDAYMONTHLY">Half off your first 3 months</a></p>
+        </div>
         <p class="small muted">Requires iOS or iPadOS 16.4 or later. In English.</p>
+      </div>
+      <div class="hero-media">
+        <input class="still" type="checkbox" id="still">
+        <picture>
+          <source media="(min-width: 600px)" type="image/webp" srcset="media/hero-landscape.webp">
+          <source media="(min-width: 600px)" srcset="media/hero-landscape.jpg">
+          <source type="image/webp" srcset="media/hero-portrait.webp">
+          <img class="hero-poster" src="media/hero-portrait.jpg" width="720" height="900" alt="A heat sink with five fins, from the app’s launch animation, drawn like colored pencil: warmed by a chip under its base, it glows amber over the chip and deep red at the tips of its fins, computed with the app’s own solver.">
+        </picture>
+        <video class="loop-video hero-video" width="1024" height="768" autoplay loop muted playsinline disablepictureinpicture disableremoteplayback aria-hidden="true">
+          <source media="(prefers-reduced-motion: no-preference) and (min-width: 600px)" src="media/hero-landscape.mp4" type="video/mp4">
+          <source media="(prefers-reduced-motion: no-preference)" src="media/hero-portrait.mp4" type="video/mp4">
+        </video>
+        <label class="still-label" for="still">Pause animation</label>
       </div>
     </div>
   </section>
 
   <div class="example-band" aria-hidden="true">
     <div class="band-track">
-      <ul class="band-list"><li>Heat through a wall</li><li>Composite wall</li><li>Insulated pipe</li><li>Cooling fin</li><li>Pin fin, round</li><li>Sudden heating of a block</li><li>Cooling a small sphere</li><li>Center of a slab over time</li><li>Corner of a wall</li><li>Two parallel plates radiating</li><li>A radiation shield</li><li>Ice melting</li><li>Counterflow heat exchanger</li><li>CPU cold plate</li><li>LED on a board</li><li>Chip on a circuit board</li><li>Car radiator section</li><li>Finned tube</li><li>Double-pipe heat exchanger</li><li>Plate heat exchanger</li><li>Window frame thermal bridge</li><li>Wall with a timber stud</li><li>Slab edge</li><li>Insulated tank</li><li>Vacuum flask</li><li>Spacecraft radiator panel</li><li>Solar collector absorber</li><li>Phase-change wall</li><li>Casting solidifying</li><li>Drying a timber board</li><li>Salt into a concrete wall</li><li>Hydrogen through a steel plate</li><li>Cooking a steak</li><li>Soldering iron tip</li><li>Mug of coffee cooling</li></ul>
-      <ul class="band-list"><li>Heat through a wall</li><li>Composite wall</li><li>Insulated pipe</li><li>Cooling fin</li><li>Pin fin, round</li><li>Sudden heating of a block</li><li>Cooling a small sphere</li><li>Center of a slab over time</li><li>Corner of a wall</li><li>Two parallel plates radiating</li><li>A radiation shield</li><li>Ice melting</li><li>Counterflow heat exchanger</li><li>CPU cold plate</li><li>LED on a board</li><li>Chip on a circuit board</li><li>Car radiator section</li><li>Finned tube</li><li>Double-pipe heat exchanger</li><li>Plate heat exchanger</li><li>Window frame thermal bridge</li><li>Wall with a timber stud</li><li>Slab edge</li><li>Insulated tank</li><li>Vacuum flask</li><li>Spacecraft radiator panel</li><li>Solar collector absorber</li><li>Phase-change wall</li><li>Casting solidifying</li><li>Drying a timber board</li><li>Salt into a concrete wall</li><li>Hydrogen through a steel plate</li><li>Cooking a steak</li><li>Soldering iron tip</li><li>Mug of coffee cooling</li></ul>
+      <ul class="band-list"><li>Heat sink</li><li>Heat through a wall</li><li>Composite wall</li><li>Insulated pipe</li><li>Cooling fin</li><li>Pin fin, round</li><li>Sudden heating of a block</li><li>Cooling a small sphere</li><li>Center of a slab over time</li><li>Corner of a wall</li><li>Two parallel plates radiating</li><li>A radiation shield</li><li>Heat sink warming up</li><li>LED on a board</li><li>Window frame thermal bridge</li><li>Wall with a steel stud</li><li>Slab edge</li><li>Insulated tank</li><li>Vacuum flask</li><li>Spacecraft radiator panel</li><li>Solar collector absorber</li><li>Soldering iron tip</li><li>Frying pan handle</li><li>3D printer bed</li></ul>
+      <ul class="band-list"><li>Heat sink</li><li>Heat through a wall</li><li>Composite wall</li><li>Insulated pipe</li><li>Cooling fin</li><li>Pin fin, round</li><li>Sudden heating of a block</li><li>Cooling a small sphere</li><li>Center of a slab over time</li><li>Corner of a wall</li><li>Two parallel plates radiating</li><li>A radiation shield</li><li>Heat sink warming up</li><li>LED on a board</li><li>Window frame thermal bridge</li><li>Wall with a steel stud</li><li>Slab edge</li><li>Insulated tank</li><li>Vacuum flask</li><li>Spacecraft radiator panel</li><li>Solar collector absorber</li><li>Soldering iron tip</li><li>Frying pan handle</li><li>3D printer bed</li></ul>
     </div>
   </div>
+
+  <section class="section shots" id="app" aria-labelledby="shots-title">
+    <div class="wrap">
+      <h2 id="shots-title" class="section-title reveal">In the <span class="pencil short">app</span></h2>
+    </div>
+    <div class="shot-strip" role="region" aria-label="Screenshots" tabindex="0">
+      <ul class="shot-list reveal-group">
+        <li><img src="media/iphone-01-draw-280.webp" srcset="media/iphone-01-draw-280.webp 280w, media/iphone-01-draw-560.webp 560w, media/iphone-01-draw-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Draw a part, see the heat. Temperature and heat flow show up as you draw."></li>
+        <li><img src="media/iphone-02-warm-280.webp" srcset="media/iphone-02-warm-280.webp 280w, media/iphone-02-warm-560.webp 560w, media/iphone-02-warm-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Watch it warm up. Runs over time, played back with a slider. Built-in example."></li>
+        <li><img src="media/iphone-03-walls-280.webp" srcset="media/iphone-03-walls-280.webp 280w, media/iphone-03-walls-560.webp 560w, media/iphone-03-walls-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Walls, frames and insulation. Heat loss and U-values of walls and window frames. Built-in example."></li>
+        <li><img src="media/iphone-04-round-280.webp" srcset="media/iphone-04-round-280.webp 280w, media/iphone-04-round-560.webp 560w, media/iphone-04-round-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Plates, long parts, round parts. Axisymmetric models for pipes, pin fins and tanks. Built-in example."></li>
+        <li><img src="media/iphone-05-radiate-280.webp" srcset="media/iphone-05-radiate-280.webp 280w, media/iphone-05-radiate-560.webp 560w, media/iphone-05-radiate-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Radiation between surfaces. Surfaces that see each other exchange heat. Built-in example."></li>
+        <li><img src="media/iphone-06-examples-280.webp" srcset="media/iphone-06-examples-280.webp 280w, media/iphone-06-examples-560.webp 560w, media/iphone-06-examples-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Learn from 24 examples. Each with notes; 11 check against textbook answers."></li>
+        <li><img src="media/iphone-07-edges-280.webp" srcset="media/iphone-07-edges-280.webp 280w, media/iphone-07-edges-560.webp 560w, media/iphone-07-edges-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Heat through each edge. Heat flux arrows, and the heat at every part. Built-in example."></li>
+        <li><img src="media/iphone-08-materials-280.webp" srcset="media/iphone-08-materials-280.webp 280w, media/iphone-08-materials-560.webp 560w, media/iphone-08-materials-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Aluminum, copper, and more. Materials with their properties and their sources. Sketch Heat Pro."></li>
+        <li><img src="media/iphone-09-light-280.webp" srcset="media/iphone-09-light-280.webp 280w, media/iphone-09-light-560.webp 560w, media/iphone-09-light-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Dark or light. Dark by default, light when you want it. Built-in example."></li>
+        <li><img src="media/iphone-10-offline-280.webp" srcset="media/iphone-10-offline-280.webp 280w, media/iphone-10-offline-560.webp 560w, media/iphone-10-offline-840.webp 840w" sizes="(min-width: 1000px) 200px, (min-width: 720px) calc((100vw - 64px) / 3.4), (min-width: 480px) calc((100vw - 48px) / 2.4), min(calc((100vw - 32px) / 1.55), 260px)" width="280" height="609" loading="lazy" decoding="async" alt="Works offline. No account. Your sketches stay on your device."></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section action band" id="action" aria-labelledby="action-title">
+    <div class="wrap">
+      <h2 id="action-title" class="section-title reveal">See it in <span class="pencil mid">action</span></h2>
+      <p class="section-intro reveal">Short videos of the app on iPhone and iPad, without sound, each with controls to play and pause it.</p>
+      <div class="previews reveal-group">
+        <figure class="preview phone">
+          <div class="preview-frame">
+            <img class="preview-poster" src="media/preview-iphone-poster-320.webp" srcset="media/preview-iphone-poster-320.webp 320w, media/preview-iphone-poster-640.webp 640w, media/preview-iphone-poster-960.webp 960w" sizes="(min-width: 1120px) 255px, (min-width: 600px) calc((100vw - 56px) * .24), 260px" width="320" height="569" loading="lazy" decoding="async" alt="The iPhone video: the headline “Draw a part, see the heat” above an iPhone showing an aluminum plate with holes, drawn as isotherms, as a hole is drawn in its middle.">
+            <video class="preview-video" id="video-iphone" data-autoplay="inview" data-start="2.5" width="608" height="1080" poster="assets/video-poster-clear.png" controls preload="none" muted playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate" aria-label="Video of the app on iPhone" aria-describedby="preview-scenes">
+              <source src="media/preview-iphone.mp4" type="video/mp4">
+            </video>
+          </div>
+          <button class="preview-toggle" type="button" aria-controls="video-iphone" hidden>Pause video</button>
+          <figcaption>iPhone</figcaption>
+        </figure>
+        <figure class="preview tablet">
+          <div class="preview-frame">
+            <img class="preview-poster" src="media/preview-ipad-poster-640.webp" srcset="media/preview-ipad-poster-640.webp 640w, media/preview-ipad-poster-1280.webp 1280w" sizes="(min-width: 1120px) 810px, (min-width: 600px) calc((100vw - 56px) * .76), calc(100vw - 32px)" width="640" height="360" loading="lazy" decoding="async" alt="The iPad video: the headline “Draw a part, see the heat” above an iPad showing the aluminum plate drawn as isotherms, with a hole just drawn in its middle, beside the Parts panel.">
+            <video class="preview-video" width="1280" height="720" poster="assets/video-poster-clear.png" controls preload="none" muted playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate" aria-label="Video of the app on iPad" aria-describedby="preview-scenes">
+              <source media="(min-width: 600px)" src="media/preview-ipad.mp4" type="video/mp4">
+              <source src="media/preview-ipad-small.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>iPad</figcaption>
+        </figure>
+      </div>
+      <div class="scenes-block reveal">
+        <h3>In the videos</h3>
+        <ol class="scenes" id="preview-scenes" role="list">
+          <li>A hole is drawn in an aluminum plate, and the isotherms bend around it at once.</li>
+          <li>In the Heat sink warming up example, the time slider plays the run: the fins warm from 25 °C, and the temperature over the chip rises on its chart.</li>
+          <li>In the Vacuum flask example, a silvered face is selected: its surface, its emissivity of 0.04, and the radiation between the walls.</li>
+          <li>In the Wall with a steel stud example, the isotherms bend toward the stud through the insulation, and the heat flux arrows show where the heat goes.</li>
+          <li>The list of the 24 examples, which run without a subscription. Most conditions and heat over time need Sketch Heat Pro.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
   <section class="feature" id="draw" aria-labelledby="draw-title">
     <div class="wrap feature-grid">
       <div class="feature-text reveal">
         <h2 id="draw-title"><span class="pencil short">Draw</span> it</h2>
         <p>Draw lines, rectangles, circles, curves, freehand strokes, and dimensions in mm, with snapping, undo, and redo. Type a dimension to resize a side.</p>
-        <p>Give each part a role: the solid part and its holes, where heat comes in and goes out, and the joints between solids. Each solid has its own material.</p>
+        <p>Give each part a role: the solid part and its holes, where heat comes in and goes out, and the edges that are insulated or lie on a line of symmetry. Each solid has its own material.</p>
         <p>Put a heat source or a probe at a single point, such as a small chip: with the Line tool, tap the point twice.</p>
         <p>Model a plate of set thickness, the section of a long part per unit depth, or the section of a round part (axisymmetric).</p>
-      </div>
-      <div class="feature-aside reveal">
-        <div class="groups">
-          <div>
-            <h3>The part</h3>
-            <ul>
-              <li>Solid</li>
-              <li>Hole</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Heat in and out</h3>
-            <ul>
-              <li>Temperature</li>
-              <li>Heat flux</li>
-              <li>Heat source</li>
-              <li>Convection</li>
-              <li>Radiation</li>
-              <li>Fluid stream</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Joints and edges</h3>
-            <ul>
-              <li>Contact</li>
-              <li>Insulated</li>
-              <li>Symmetry</li>
-            </ul>
+        <div class="feature-aside reveal">
+          <div class="groups">
+            <div>
+              <h3>The part</h3>
+              <ul>
+                <li>Solid</li>
+                <li>Hole</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Heat in and out</h3>
+              <ul>
+                <li>Temperature</li>
+                <li>Heat flux</li>
+                <li>Heat source</li>
+                <li>Convection</li>
+                <li>Radiation</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Edges</h3>
+              <ul>
+                <li>Insulated</li>
+                <li>Symmetry</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
+      <figure class="feature-shot reveal">
+        <img src="media/ipad-01-draw-640.webp" srcset="media/ipad-01-draw-640.webp 640w, media/ipad-01-draw-1280.webp 1280w" sizes="(min-width: 960px) 600px, calc(100vw - 32px)" width="640" height="480" loading="lazy" decoding="async" alt="Draw a part, see the heat. Temperature and heat flow show up as you draw. On iPad, an aluminum plate with three round holes and a slot, held at 100 °C at its left end and cooled by water at its right end, drawn as labeled isotherms that bend around the holes, with the hole just drawn selected and the Results tab showing the heat into the part at each edge.">
+      </figure>
     </div>
   </section>
 
@@ -110,50 +192,50 @@
         <ul class="fields" aria-label="Some of the fields you can show">
           <li>Temperature <span class="u">°C</span></li>
           <li>Heat flux <span class="u">W/m²</span></li>
-          <li>Liquid fraction <span class="u">%</span></li>
-          <li>Concentration <span class="u">kg/m³</span></li>
         </ul>
         <ul class="ticks">
-          <li>See isotherms, heat flux arrows, the melt front, and the temperature along each fluid stream.</li>
-          <li>Type h for a convection edge, or have it worked out from the fluid and how it moves: still or moving air, water, or oil.</li>
+          <li>See isotherms and heat flux arrows.</li>
+          <li>Type h and the fluid temperature for a convection edge.</li>
+          <li>Give a radiating edge its emissivity from a list of surfaces, and let surfaces that see each other exchange heat in long parts; let a surface take in sunlight or lamp light.</li>
           <li>Play a run over time back with the time slider, and read when a probe reaches a temperature.</li>
           <li>Read probes at a point, along a line, or over an area, and the heat into the part at each edge.</li>
           <li>Work in SI units (mm, W, °C) or US units (in, BTU/h, °F).</li>
         </ul>
+        <div class="feature-aside reveal">
+          <h3 class="aside-title">Two analyses</h3>
+          <ul class="aside-list">
+            <li><strong>Steady</strong> The temperature, the heat flux, and the heat through each edge, with the heat balance.</li>
+            <li><strong>Over time</strong> How fast a part warms up or cools down from its starting temperature.</li>
+          </ul>
+        </div>
       </div>
-      <div class="feature-aside reveal">
-        <h3 class="aside-title">Four analyses</h3>
-        <ul class="aside-list">
-          <li><strong>Steady</strong> The temperature, the heat flux, and the heat through each edge, with the heat balance.</li>
-          <li><strong>Over time</strong> How fast a part warms up or cools down from its starting temperature.</li>
-          <li><strong>Melting and freezing</strong> The melt front and the liquid fraction, as ice melts or a casting freezes.</li>
-          <li><strong>Diffusion</strong> Moisture, salt, or a gas spreading through a solid.</li>
-        </ul>
-      </div>
+      <figure class="feature-shot reveal">
+        <img src="media/ipad-02-warm-640.webp" srcset="media/ipad-02-warm-640.webp 640w, media/ipad-02-warm-1280.webp 1280w" sizes="(min-width: 960px) 600px, calc(100vw - 32px)" width="640" height="480" loading="lazy" decoding="async" alt="Watch it warm up. Runs over time, played back with a slider. Built-in example. On iPad, a heat sink under a 10 W chip warming up, paused partway with the time slider, and the Results tab with the temperature over time.">
+      </figure>
     </div>
   </section>
 
   <section class="feature" id="examples" aria-labelledby="examples-title">
     <div class="wrap feature-grid">
       <div class="feature-text reveal">
-        <h2 id="examples-title">Learn with <span class="pencil long">the examples</span></h2>
+        <h2 id="examples-title">Learn with <span class="pencil long">24 examples</span></h2>
         <p>Each example has notes on what to look for, the theory value where there is one, and what to try next. Every example runs without a subscription, in every analysis.</p>
-        <p>Pick from metals, plastics, building and insulation materials, soils and rocks, and materials that melt, such as aluminum 6061-T6, copper, brick, mineral wool, ice, and paraffin, each with its properties and their sources. Air, water, glycol mixtures, and engine oil serve convection and fluid streams, and a list of surfaces gives emissivities for radiation.</p>
+        <p>Pick from metals, plastics, glass, building and insulation materials, soils and rocks, such as aluminum 6061-T6, copper, brick, and mineral wool, each with its properties and their sources. A list of surfaces gives emissivities for radiation.</p>
+        <div class="feature-aside reveal">
+          <h3 class="aside-title">The examples menu</h3>
+          <ul class="aside-list">
+            <li><strong>Getting started</strong> Heat sink</li>
+            <li><strong>Checks against theory</strong> Heat through a wall; Composite wall; Insulated pipe; Cooling fin; Pin fin, round; Sudden heating of a block; Cooling a small sphere; Center of a slab over time; Corner of a wall; Two parallel plates radiating; A radiation shield</li>
+            <li><strong>Electronics</strong> Heat sink warming up; LED on a board</li>
+            <li><strong>Buildings and insulation</strong> Window frame thermal bridge; Wall with a steel stud; Slab edge; Insulated tank</li>
+            <li><strong>Radiation</strong> Vacuum flask; Spacecraft radiator panel; Solar collector absorber</li>
+            <li><strong>Everyday</strong> Soldering iron tip; Frying pan handle; 3D printer bed</li>
+          </ul>
+        </div>
       </div>
-      <div class="feature-aside reveal">
-        <h3 class="aside-title">The examples menu</h3>
-        <ul class="aside-list">
-          <li><strong>Getting started</strong> Heat sink</li>
-          <li><strong>Checks against theory</strong> Heat through a wall; Composite wall; Insulated pipe; Cooling fin; Pin fin, round; Sudden heating of a block; Cooling a small sphere; Center of a slab over time; Corner of a wall; Two parallel plates radiating; A radiation shield; Ice melting; Counterflow heat exchanger</li>
-          <li><strong>Electronics</strong> CPU cold plate; LED on a board; Chip on a circuit board</li>
-          <li><strong>Radiators and exchangers</strong> Car radiator section; Finned tube; Double-pipe heat exchanger; Plate heat exchanger</li>
-          <li><strong>Buildings and insulation</strong> Window frame thermal bridge; Wall with a timber stud; Slab edge; Insulated tank</li>
-          <li><strong>Radiation</strong> Vacuum flask; Spacecraft radiator panel; Solar collector absorber</li>
-          <li><strong>Melting and freezing</strong> Phase-change wall; Casting solidifying</li>
-          <li><strong>Diffusion</strong> Drying a timber board; Salt into a concrete wall; Hydrogen through a steel plate</li>
-          <li><strong>Everyday</strong> Cooking a steak; Soldering iron tip; Mug of coffee cooling</li>
-        </ul>
-      </div>
+      <figure class="feature-shot reveal">
+        <img src="media/ipad-06-examples-640.webp" srcset="media/ipad-06-examples-640.webp 640w, media/ipad-06-examples-1280.webp 1280w" sizes="(min-width: 960px) 600px, calc(100vw - 32px)" width="640" height="480" loading="lazy" decoding="async" alt="Learn from 24 examples. Each with notes; 11 check against textbook answers. On iPad, the list of examples open over the heat sink: the starting example, then the checks against theory.">
+      </figure>
     </div>
   </section>
 
@@ -161,7 +243,7 @@
     <div class="wrap feature-grid">
       <div class="feature-text reveal">
         <h2 id="theory-title">Compare with <span class="pencil mid">theory</span></h2>
-        <p>Thirteen examples follow cases with a known answer from heat transfer textbooks. When the run is done, the Results tab shows the theory value beside the app’s own value, and whether they agree within the stated tolerance.</p>
+        <p>Eleven examples follow cases with a known answer from heat transfer textbooks. When the run is done, the Results tab shows the theory value beside the app’s own value, and whether they agree within the stated tolerance.</p>
         <p>Change the part and see how far the answer moves: make a fin longer, a wall thicker, or the insulation on a pipe thicker.</p>
       </div>
       <div class="feature-aside reveal">
@@ -173,8 +255,7 @@
           <li><strong>Corner of a wall</strong> The heat through the corner per unit depth, kΔT((ℓ₁ + ℓ₂)/t + 0.55873), where ℓ₁ and ℓ₂ are the walls’ inside lengths, t is their thickness, and 0.55873 is the corner’s own shape factor.</li>
           <li><strong>Cooling a small sphere</strong> The whole sphere cools at one temperature, within 1% of the starting temperature difference, while h·r/k is 0.03 or less.</li>
           <li><strong>A radiation shield</strong> One shield with the plates’ emissivity halves the radiation between wide plates.</li>
-          <li><strong>Counterflow heat exchanger</strong> The effectiveness and the log-mean temperature difference, from the ε–NTU relations.</li>
-          <li><strong>Ice melting</strong> The position of the melt front over time, from Neumann’s solution.</li>
+          <li><strong>Sudden heating of a block</strong> The temperature inside a block after its face is suddenly heated, from the error-function solution.</li>
         </ul>
       </div>
     </div>
@@ -191,19 +272,18 @@
             <li>Draw your own outline and holes in a plate of aluminum 6061-T6 or copper, with a hot edge and a cooled edge, in steady heat.</li>
             <li>Coarse and Medium meshes.</li>
             <li>Projects, files, units, and the help.</li>
-            <li>View the sample paper drawing.</li>
           </ul>
         </div>
         <div class="plan pro">
           <h3>Sketch Heat Pro adds</h3>
           <ul class="ticks">
-            <li>Every condition: heat flux, heat sources, radiation, fluid streams, contact and symmetry, and probes.</li>
+            <li>Every condition: more temperatures and convection, heat flux, heat sources, radiation and symmetry, and probes.</li>
+            <li>Radiation between surfaces that see each other.</li>
             <li>Every material, and your own materials.</li>
-            <li>Heat over time, melting and freezing, and diffusion.</li>
-            <li>Convection worked out from the situation: still or moving air, water or oil.</li>
+            <li>Heat over time, played back with a slider.</li>
+            <li>Per-unit-depth and axisymmetric models.</li>
             <li>Fine meshes for more detail.</li>
             <li>Edit the examples.</li>
-            <li>Import your own paper drawings from a photo.</li>
             <li>Reports with the model settings and probe readings.</li>
           </ul>
         </div>
@@ -253,9 +333,9 @@
   <section class="cta band lit" id="get" aria-labelledby="get-title">
     <div class="wrap reveal">
       <h2 id="get-title">Sketch Heat for iPhone and iPad</h2>
-      <p>Learn how parts warm up, cool down, melt, and freeze by sketching. Requires iOS or iPadOS 16.4 or later.</p>
+      <p>Learn how parts warm up and cool down by sketching. Requires iOS or iPadOS 16.4 or later.</p>
       <div class="actions center">
-        <a class="btn primary" href="https://apps.apple.com/us/developer/journey-on/id1807155063">Coming soon to the App Store</a>
+        <a class="btn primary" href="https://apps.apple.com/app/sketch-heat/id6831361610">Download on the App Store</a>
       </div>
       <p class="small muted">Questions? Email <a href="mailto:support@journeyon.co">support@journeyon.co</a> or read the <a href="support/">support page</a>.</p>
     </div>
